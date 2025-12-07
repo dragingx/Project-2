@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project 2 - Portfolio Showcase</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {margin:0;padding:0;font-family:'Roboto',sans-serif;background:#f9f9f9;color:#333;}
+  header {background:#333 url('https://source.unsplash.com/1600x900/?portfolio,creative') center/cover no-repeat;color:white;text-align:center;padding:6em 2em;position:relative;overflow:hidden;}
+  header::after {content:"";position:absolute;inset:0;background:rgba(0,0,0,0.5);}
+  header h1 {position:relative;font-size:3em;margin-bottom:0.5em;}
+  header p {position:relative;font-size:1.2em;margin-bottom:1em;}
+  .projects {display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2em;padding:4em 2em;max-width:1200px;margin:auto;}
+  .project-card {background:white;border-radius:15px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.1);transition:transform 0.3s, box-shadow 0.3s; cursor:pointer;}
+  .project-card:hover {transform:scale(1.03);box-shadow:0 12px 35px rgba(0,0,0,0.2);}
+  .project-card img {width:100%;display:block;transition:transform 0.5s;}
+  .project-card:hover img {transform:scale(1.1);}
+  .project-card h3 {margin:1em;text-align:center;color:#0077cc;}
+  .btn {display:block;text-align:center;margin:1em auto;background:#ff7f50;color:white;padding:0.8em 1.5em;border-radius:50px;text-decoration:none;font-weight:bold;transition:0.3s;width:80%;}
+  .btn:hover {background:#ff5722;}
+  footer {text-align:center;padding:2em;background:#222;color:white;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Portfolio Projects</h1>
+  <p>A showcase of my latest web designs and apps</p>
+</header>
+
+<section class="projects">
+  <div class="project-card">
+    <img src="https://source.unsplash.com/600x400/?website,design" alt="Project 1">
+    <h3>Creative Website</h3>
+    <a href="mailto:aopfniso@gmail.com" class="btn">Inquire About This Project</a>
+  </div>
+  <div class="project-card">
+    <img src="https://source.unsplash.com/600x400/?app,interface" alt="Project 2">
+    <h3>Interactive Web App</h3>
+    <a href="mailto:aopfniso@gmail.com" class="btn">Inquire About This Project</a>
+  </div>
+  <div class="project-card">
+    <img src="https://source.unsplash.com/600x400/?portfolio,design" alt="Project 3">
+    <h3>Portfolio Showcase</h3>
+    <a href="mailto:aopfniso@gmail.com" class="btn">Inquire About This Project</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 ProCreate-Freelancing
+</footer>
+
+</body>
+</html>
